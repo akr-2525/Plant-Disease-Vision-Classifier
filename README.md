@@ -1,6 +1,6 @@
 # Plant Disease Vision Classifier 🌿
 
-AgriVision AI is an end-to-end computer vision and machine learning pipeline designed to automatically detect, quantify, and treat plant diseases. Beyond simple classification, the system processes raw RGB images, quantifies the physical severity of the necrosis, and generates a polished PDF report featuring confidence scores and actionable agricultural treatment plans.
+This repository contains an end-to-end computer vision and machine learning pipeline designed to automatically detect, quantify, and treat plant diseases. Beyond simple classification, the system processes raw RGB images, quantifies the physical severity of the necrosis, and generates a polished PDF report featuring confidence scores and actionable agricultural treatment plans.
 
 ## 🚀 Core Features
 * **Deep Learning Classifier:** Utilizes a Convolutional Neural Network (EfficientNetB0) built with TensorFlow/Keras to classify 38 distinct plant and disease categories.
