@@ -1,4 +1,4 @@
-# AgriVision AI: Enterprise Botanical Diagnostic System 🌿
+# Plant Disease Vision Classifier 🌿
 
 AgriVision AI is an end-to-end computer vision and machine learning pipeline designed to automatically detect, quantify, and treat plant diseases. Beyond simple classification, the system processes raw RGB images, quantifies the physical severity of the necrosis, and generates a polished PDF report featuring confidence scores and actionable agricultural treatment plans.
 
