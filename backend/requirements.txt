@@ -1,0 +1,14 @@
+# Backend dependencies
+# Local (Windows):  tensorflow-intel==2.17.1
+# Deploy (Linux):   tensorflow==2.17.1
+fastapi==0.138.0
+uvicorn[standard]==0.35.0
+python-multipart==0.0.17
+pydantic==2.13.4
+tensorflow==2.17.1
+keras==3.15.0
+opencv-python-headless==4.11.0.86
+Pillow==12.2.0
+numpy==1.26.4
+fpdf2==2.8.7
+huggingface_hub==0.26.2

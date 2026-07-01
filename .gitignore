@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Temp / generated files
+backend/temp/
+test_report.pdf
+test_api.py
+
+# Large model file — store on HuggingFace, not git
+backend/models/model.keras
+efficientnet_plant_model.keras
+
+# Leftover empty folder from refactoring
+plant-disease-classifier/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
